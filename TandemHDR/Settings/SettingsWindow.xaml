@@ -227,7 +227,7 @@
                                            RequestNavigate="OnSourceLinkNavigate"
                                            Foreground="{DynamicResource CheckAccentBrush}">Source code on GitHub</Hyperlink>
                             </TextBlock>
-                            <TextBlock Text="Copyright © 2026 Lachlan Dennis. MIT License." HorizontalAlignment="Center"
+                            <TextBlock Text="Copyright © 2026 Vapour38. MIT License." HorizontalAlignment="Center"
                                        Margin="0,16,0,0" Style="{StaticResource SecondaryText}" />
                         </StackPanel>
 

@@ -16,8 +16,8 @@
     <DebugType>none</DebugType>
     <Version>0.6.1</Version>
     <Product>Tandem HDR</Product>
-    <Company>Lachlan Dennis</Company>
-    <Copyright>Copyright (c) 2026 Lachlan Dennis</Copyright>
+    <Company>Vapour38</Company>
+    <Copyright>Copyright (c) 2026 Vapour38</Copyright>
     <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
     <ApplicationIcon>app.ico</ApplicationIcon>
     <DefineConstants Condition="'$(DevBuild)' == 'true'">$(DefineConstants);DEV</DefineConstants>
